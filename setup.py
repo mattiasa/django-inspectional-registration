@@ -109,7 +109,7 @@ def readlist(filename):
 # let it use the custom fixers from the custom_fixers
 # package.
 extra = {}
-if sys.version_info >= (3, 0):
+if sys.version_info >= (3, 0) and sys.version_info <= (3, 8):
     extra.update(
         use_2to3=True,
     )
